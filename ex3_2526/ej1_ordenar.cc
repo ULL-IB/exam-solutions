@@ -51,6 +51,14 @@ void Ordenar(std::vector<double>& vector) {
       ++i;
     }
   }
+  /* Alternativa usando for:
+  for (size_t i{1}; i < vector.size(); ++i) {
+    if (vector[i - 1] > vector[i]) {
+      Intercambio(vector[i - 1], vector[i]);
+      i = 0;
+    }
+  }
+  */
 }
 
 int main(int argc, char** argv) {
